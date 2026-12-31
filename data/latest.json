@@ -1,77 +1,55 @@
 {
   "meta": {
     "app_name": "트렌드 레이더",
-    "source": "muse-trend-radar",
+    "source": "github-actions-collect",
     "schema_version": 1,
     "timezone": "Asia/Seoul",
     "date": "2026-12-31",
-    "collected_at": "2026-12-30T23:32:23.112Z",
-    "exported_at": "2026-12-31T04:46:18.541Z",
+    "collected_at": "2026-12-31T15:35:49+09:00",
+    "exported_at": "2026-12-31T06:35:49+00:00",
     "channels": {
-      "signal": {
-        "status": "done",
-        "date": "2026-12-31",
-        "collected_at": "2026-12-30T23:32:23.112Z",
-        "entry_count": null,
-        "channel_counts": {},
-        "note": "2026-12-31 수집. 쇼핑인사이트 10분야 각 1~20위 partial(21~100위 미확인), 구글 트렌드 rising 25개 partial·쇼핑 신호 없음, 유튜브 검색 인덱스 기반 partial·조회수 미표시, 인스타그램 해시태그 CLI 없어 social.search 대체·광고성 높음, 스레드 트렌드 비어 있어 검색 2건만. 절대 검색수 실측 없어 searchVolume 전부 null."
-      },
       "naver_shopping_insight": {
         "status": "success",
         "date": "2026-12-31",
         "collected_at": "2026-12-31",
         "entry_count": 200,
         "failed_categories": [],
-        "note": "원천 화면에서 최근 7일(2026-12-24~2026-12-30) 분야 10개 각 1~20위까지 확인해 저장. 목표 100위 중 21~100위는 이번 수집에서 확인하지 못해 partial. 순위는 분야 내 상대 순위이며 절대 검색수가 아님."
+        "note": "네이버 데이터랩 쇼핑인사이트 분야별 인기 검색어 순위"
       },
       "google": {
-        "status": "partial",
+        "status": "success",
         "date": "2026-12-31",
         "collected_at": "2026-12-31",
-        "entry_count": 25,
-        "note": "원천 급상승 첫 페이지 25개만 확인(최대 50개 중), 다음 페이지 이동 불가. 쇼핑 상품 신호는 제외 규칙 통과 항목 없음, 씨앗 Explore 연관 급상승은 검증 가능 형태로 확인 못함. 수치는 구글 표시 대략 구간·증가율이며 절대 검색수가 아님, 상대 지수 미표시로 null."
+        "entry_count": 10,
+        "note": "구글 트렌드 한국 급상승 검색어 RSS. 대략 구간 표기는 표시 그대로이며 절대 검색수가 아닙니다."
       },
       "youtube": {
-        "status": "partial",
+        "status": "success",
         "date": "2026-12-31",
         "collected_at": "2026-12-31",
-        "entry_count": 34,
-        "note": "유튜브 트렌딩 원천 화면 직접 렌더링 못해 youtube.com 영상 웹 검색 결과로 수집, 조회수 미표시로 viewLabel 빈 문자열. 조회수는 영상 기준 수치이며 시장 수요 총량으로 환산하지 않음. growthLabel은 화면 표시 확인 못해 빈 문자열, 상대 시점은 detail에 기록."
+        "entry_count": 30,
+        "note": "유튜브 Data API v3 최근 7일 상품 관련 영상 신호. 조회수는 영상 기준 수치이며 공식 분야 순위가 아닙니다."
       },
       "instagram": {
-        "status": null,
+        "status": "not_collected",
         "date": null,
         "collected_at": null,
         "entry_count": null,
-        "note": "별도 수집 상태 기록 없음 (전체 신호 수집에 포함)"
+        "note": "GitHub 자동 수집에서 수집하지 않습니다. 기존 데이터만 보존합니다."
       },
       "threads": {
-        "status": null,
+        "status": "not_collected",
         "date": null,
         "collected_at": null,
         "entry_count": null,
-        "note": "별도 수집 상태 기록 없음 (전체 신호 수집에 포함)"
-      },
-      "seed_discovery": {
-        "status": "done",
-        "date": "2026-12-31",
-        "collected_at": "2026-12-30T23:30:17.976Z",
-        "entry_count": null,
-        "note": "쇼핑인사이트·유튜브 씨앗 제안은 각 액션에서 이미 저장 시도됨(일부 중복·제외로 스킵). 정리 제안은 4주 연속 약화 근거가 없어 0개. 인스타그램은 해시태그 검색 명령이 없어 social.search 대체, 스레드 트렌드는 비어 있었음."
-      },
-      "seasonal_history": {
-        "status": "done",
-        "date": null,
-        "collected_at": null,
-        "entry_count": 22600,
-        "note": "최종 마감: 2017년 8월~2026년 12월 전체 1130개 조합(기존 확인 36개 + 이번 수집 1094개) × 10개 분야 상위 20위 확인 완료. 각 조합은 해당 연도 같은 달 전체 기간 기준이며, 2026년 12월만 진행 중인 부분월로 12월 1~21일 조회 가능 범위 기준이다. 씨앗 제안 5개는 반복 등장 키워드 중 인터넷 판매용 쇼핑 검색어만 골랐으며 확정 후보가 아니다."
+        "note": "GitHub 자동 수집에서 수집하지 않습니다. 기존 데이터만 보존합니다."
       },
       "china_sourcing": {
-        "status": null,
-        "date": "2026-12-31",
+        "status": "not_collected",
+        "date": null,
         "collected_at": null,
         "entry_count": 26,
-        "note": "2026-12-31 중국 후보 추가: 1688 0개, 타오바오 2개, 알리바바 0개 (오늘 누적 6개). 앞선 타오바오 2개가 서버 제외 규칙에 걸려 저장되지 않아, 오늘 타오바오 한도 내에서 신호 근거 있는 다른 후보 2개로 대체 시도. 전부 미검증, 단가·MOQ 미확인."
+        "note": "중국 소싱 신규 가설은 자동 생성하지 않습니다. 기존 후보만 보존합니다."
       }
     },
     "counts": {
@@ -85,7 +63,7 @@
     },
     "entry_counts": {
       "shopping_snapshot_entries": 5783,
-      "external_trend_entries": 134
+      "external_trend_entries": 115
     }
   },
   "exportedAt": "2026-12-31",
@@ -54290,1289 +54268,29 @@
         "여가/생활편의"
       ],
       "failed_categories": [],
-      "note": "원천 화면에서 최근 7일(2026-12-24~2026-12-30) 분야 10개 각 1~20위까지 확인해 저장. 목표 100위 중 21~100위는 이번 수집에서 확인하지 못해 partial. 순위는 분야 내 상대 순위이며 절대 검색수가 아님.",
+      "note": "네이버 데이터랩 쇼핑인사이트 분야별 인기 검색어 순위",
       "collected_at": "2026-12-31",
       "entries": [
         {
-          "id": 8286,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 1,
-          "keyword": "행거",
-          "norm_key": "행거",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8287,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 2,
-          "keyword": "화장대",
-          "norm_key": "화장대",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8288,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 3,
-          "keyword": "식탁의자",
-          "norm_key": "식탁의자",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8289,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 4,
-          "keyword": "쇼파",
-          "norm_key": "쇼파",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8290,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 5,
-          "keyword": "책상",
-          "norm_key": "책상",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8291,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 6,
-          "keyword": "침대",
-          "norm_key": "침대",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8292,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 7,
-          "keyword": "식탁",
-          "norm_key": "식탁",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8293,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 8,
-          "keyword": "서랍장",
-          "norm_key": "서랍장",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8294,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 9,
-          "keyword": "침대프레임",
-          "norm_key": "침대프레임",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8295,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 10,
-          "keyword": "책장",
-          "norm_key": "책장",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8296,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 11,
-          "keyword": "파티션",
-          "norm_key": "파티션",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8297,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 12,
-          "keyword": "옷장",
-          "norm_key": "옷장",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8298,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 13,
-          "keyword": "수납장",
-          "norm_key": "수납장",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8299,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 14,
-          "keyword": "현판",
-          "norm_key": "현판",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8300,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 15,
-          "keyword": "소파",
-          "norm_key": "소파",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8301,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 16,
-          "keyword": "의자",
-          "norm_key": "의자",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8302,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 17,
-          "keyword": "전신거울",
-          "norm_key": "전신거울",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8303,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 18,
-          "keyword": "극세사이불",
-          "norm_key": "극세사이불",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8304,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 19,
-          "keyword": "벙커침대",
-          "norm_key": "벙커침대",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8305,
-          "date": "2026-12-31",
-          "category": "가구/인테리어",
-          "rank": 20,
-          "keyword": "앞치마",
-          "norm_key": "앞치마",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8266,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 1,
-          "keyword": "가습기",
-          "norm_key": "가습기",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8267,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 2,
-          "keyword": "비데",
-          "norm_key": "비데",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8268,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 3,
-          "keyword": "냉장고",
-          "norm_key": "냉장고",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8269,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 4,
-          "keyword": "노트북",
-          "norm_key": "노트북",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8270,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 5,
-          "keyword": "ai안경",
-          "norm_key": "ai안경",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8271,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 6,
-          "keyword": "라디오",
-          "norm_key": "라디오",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8272,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 7,
-          "keyword": "전자레인지",
-          "norm_key": "전자레인지",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8273,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 8,
-          "keyword": "김치냉장고",
-          "norm_key": "김치냉장고",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8274,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 9,
-          "keyword": "정수기",
-          "norm_key": "정수기",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8275,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 10,
-          "keyword": "에어프라이어",
-          "norm_key": "에어프라이어",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8276,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 11,
-          "keyword": "닌텐도스위치2",
-          "norm_key": "닌텐도스위치2",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8277,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 12,
-          "keyword": "무선청소기",
-          "norm_key": "무선청소기",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8278,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 13,
-          "keyword": "가열식가습기",
-          "norm_key": "가열식가습기",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8279,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 14,
-          "keyword": "제습기",
-          "norm_key": "제습기",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8280,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 15,
-          "keyword": "쿠쿠압력밥솥",
-          "norm_key": "쿠쿠압력밥솥",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8281,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 16,
-          "keyword": "공기청정기",
-          "norm_key": "공기청정기",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8282,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 17,
-          "keyword": "인덕션",
-          "norm_key": "인덕션",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8283,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 18,
-          "keyword": "로봇청소기",
-          "norm_key": "로봇청소기",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8284,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 19,
-          "keyword": "세탁기",
-          "norm_key": "세탁기",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8285,
-          "date": "2026-12-31",
-          "category": "디지털/가전",
-          "rank": 20,
-          "keyword": "무전기",
-          "norm_key": "무전기",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8366,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 1,
-          "keyword": "텀블러",
-          "norm_key": "텀블러",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8367,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 2,
-          "keyword": "빨래건조대",
-          "norm_key": "빨래건조대",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8368,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 3,
-          "keyword": "다이어리",
-          "norm_key": "다이어리",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8369,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 4,
-          "keyword": "멀티탭",
-          "norm_key": "멀티탭",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8370,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 5,
-          "keyword": "2027탁상달력",
-          "norm_key": "2027탁상달력",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8371,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 6,
-          "keyword": "졸업식꽃다발",
-          "norm_key": "졸업식꽃다발",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8372,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 7,
-          "keyword": "스노우체인",
-          "norm_key": "스노우체인",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8373,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 8,
-          "keyword": "보온도시락",
-          "norm_key": "보온도시락",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8374,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 9,
-          "keyword": "안마의자",
-          "norm_key": "안마의자",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8375,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 10,
-          "keyword": "난방텐트",
-          "norm_key": "난방텐트",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8376,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 11,
-          "keyword": "금고",
-          "norm_key": "금고",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8377,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 12,
-          "keyword": "2027다이어리",
-          "norm_key": "2027다이어리",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8378,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 13,
-          "keyword": "졸업꽃다발",
-          "norm_key": "졸업꽃다발",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8379,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 14,
-          "keyword": "꽃다발",
-          "norm_key": "꽃다발",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8380,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 15,
-          "keyword": "스타벅스텀블러",
-          "norm_key": "스타벅스텀블러",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8381,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 16,
-          "keyword": "수건",
-          "norm_key": "수건",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8382,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 17,
-          "keyword": "가계부",
-          "norm_key": "가계부",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8383,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 18,
-          "keyword": "벽걸이달력",
-          "norm_key": "벽걸이달력",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8384,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 19,
-          "keyword": "문풍지",
-          "norm_key": "문풍지",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8385,
-          "date": "2026-12-31",
-          "category": "생활/건강",
-          "rank": 20,
-          "keyword": "식기건조대",
-          "norm_key": "식기건조대",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8346,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 1,
-          "keyword": "노스페이스패딩",
-          "norm_key": "노스페이스패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8347,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 2,
-          "keyword": "롱패딩",
-          "norm_key": "롱패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8348,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 3,
-          "keyword": "패딩",
-          "norm_key": "패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8349,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 4,
-          "keyword": "등산화",
-          "norm_key": "등산화",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8350,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 5,
-          "keyword": "핫팩",
-          "norm_key": "핫팩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8351,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 6,
-          "keyword": "아이젠",
-          "norm_key": "아이젠",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8352,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 7,
-          "keyword": "k2패딩",
-          "norm_key": "k2패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8353,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 8,
-          "keyword": "디스커버리패딩",
-          "norm_key": "디스커버리패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8354,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 9,
-          "keyword": "여성패딩",
-          "norm_key": "여성패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8355,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 10,
-          "keyword": "스노우피크패딩",
-          "norm_key": "스노우피크패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8356,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 11,
-          "keyword": "아이더패딩",
-          "norm_key": "아이더패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8357,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 12,
-          "keyword": "여성롱패딩",
-          "norm_key": "여성롱패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8358,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 13,
-          "keyword": "발열조끼",
-          "norm_key": "발열조끼",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8359,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 14,
-          "keyword": "여자롱패딩",
-          "norm_key": "여자롱패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8360,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 15,
-          "keyword": "노스페이스롱패딩",
-          "norm_key": "노스페이스롱패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8361,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 16,
-          "keyword": "넥워머",
-          "norm_key": "넥워머",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8362,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 17,
-          "keyword": "블랙야크패딩",
-          "norm_key": "블랙야크패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8363,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 18,
-          "keyword": "네파패딩",
-          "norm_key": "네파패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8364,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 19,
-          "keyword": "디스커버리롱패딩",
-          "norm_key": "디스커버리롱패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8365,
-          "date": "2026-12-31",
-          "category": "스포츠/레저",
-          "rank": 20,
-          "keyword": "트레킹화",
-          "norm_key": "트레킹화",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8326,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 1,
-          "keyword": "과메기",
-          "norm_key": "과메기",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8327,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 2,
-          "keyword": "해각포",
-          "norm_key": "해각포",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8328,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 3,
-          "keyword": "오메가3",
-          "norm_key": "오메가3",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8329,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 4,
-          "keyword": "떡국떡",
-          "norm_key": "떡국떡",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8330,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 5,
-          "keyword": "명가삼대떡집",
-          "norm_key": "명가삼대떡집",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8331,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 6,
-          "keyword": "닭가슴살",
-          "norm_key": "닭가슴살",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8332,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 7,
-          "keyword": "마그네슘",
-          "norm_key": "마그네슘",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8333,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 8,
-          "keyword": "사과",
-          "norm_key": "사과",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8334,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 9,
-          "keyword": "쌀20kg",
-          "norm_key": "쌀20kg",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8335,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 10,
-          "keyword": "귤",
-          "norm_key": "귤",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8336,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 11,
-          "keyword": "곱창김",
-          "norm_key": "곱창김",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8337,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 12,
-          "keyword": "킹크랩",
-          "norm_key": "킹크랩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8338,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 13,
-          "keyword": "젖산마그네슘",
-          "norm_key": "젖산마그네슘",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8339,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 14,
-          "keyword": "귤10kg",
-          "norm_key": "귤10kg",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8340,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 15,
-          "keyword": "대게",
-          "norm_key": "대게",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8341,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 16,
-          "keyword": "고구마",
-          "norm_key": "고구마",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8342,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 17,
-          "keyword": "꼬막",
-          "norm_key": "꼬막",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8343,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 18,
-          "keyword": "딸기",
-          "norm_key": "딸기",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8344,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 19,
-          "keyword": "레드향",
-          "norm_key": "레드향",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8345,
-          "date": "2026-12-31",
-          "category": "식품",
-          "rank": 20,
-          "keyword": "유산균",
-          "norm_key": "유산균",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8386,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 1,
-          "keyword": "대마도배편",
-          "norm_key": "대마도배편",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8387,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 2,
-          "keyword": "장기렌트",
-          "norm_key": "장기렌트",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8388,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 3,
-          "keyword": "자동차리스",
-          "norm_key": "자동차리스",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8389,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 4,
-          "keyword": "부산후쿠오카배편",
-          "norm_key": "부산후쿠오카배편",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8390,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 5,
-          "keyword": "혜화연극",
-          "norm_key": "혜화연극",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8391,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 6,
-          "keyword": "생화꽃다발",
-          "norm_key": "생화꽃다발",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8392,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 7,
-          "keyword": "신세계상품권",
-          "norm_key": "신세계상품권",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8393,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 8,
-          "keyword": "일본여행",
-          "norm_key": "일본여행",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8394,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 9,
-          "keyword": "구글기프트카드",
-          "norm_key": "구글기프트카드",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8395,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 10,
-          "keyword": "졸업식꽃다발",
-          "norm_key": "졸업식꽃다발",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8396,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 11,
-          "keyword": "cgv팝콘",
-          "norm_key": "cgv팝콘",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8397,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 12,
-          "keyword": "전주한옥마을숙소",
-          "norm_key": "전주한옥마을숙소",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8398,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 13,
-          "keyword": "투썸케이크",
-          "norm_key": "투썸케이크",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8399,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 14,
-          "keyword": "이심",
-          "norm_key": "이심",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8400,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 15,
-          "keyword": "투썸스초생",
-          "norm_key": "투썸스초생",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8401,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 16,
-          "keyword": "파리바게트케이크",
-          "norm_key": "파리바게트케이크",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8402,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 17,
-          "keyword": "꽃다발",
-          "norm_key": "꽃다발",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8403,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 18,
-          "keyword": "화환",
-          "norm_key": "화환",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8404,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 19,
-          "keyword": "후쿠오카배편",
-          "norm_key": "후쿠오카배편",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8405,
-          "date": "2026-12-31",
-          "category": "여가/생활편의",
-          "rank": 20,
-          "keyword": "코스트코상품권",
-          "norm_key": "코스트코상품권",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8306,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 1,
-          "keyword": "레고",
-          "norm_key": "레고",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8307,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 2,
-          "keyword": "초등학생책가방",
-          "norm_key": "초등학생책가방",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8308,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 3,
-          "keyword": "키즈패딩",
-          "norm_key": "키즈패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8309,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 4,
-          "keyword": "포켓몬카드",
-          "norm_key": "포켓몬카드",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8310,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 5,
-          "keyword": "노스페이스키즈패딩",
-          "norm_key": "노스페이스키즈패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8311,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 6,
-          "keyword": "키즈롱패딩",
-          "norm_key": "키즈롱패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8312,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 7,
-          "keyword": "물티슈",
-          "norm_key": "물티슈",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8313,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 8,
-          "keyword": "뉴발란스키즈패딩",
-          "norm_key": "뉴발란스키즈패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8314,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 9,
-          "keyword": "아이스비스킷",
-          "norm_key": "아이스비스킷",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8315,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 10,
-          "keyword": "뮤즈핑",
-          "norm_key": "뮤즈핑",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8316,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 11,
-          "keyword": "네파키즈패딩",
-          "norm_key": "네파키즈패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8317,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 12,
-          "keyword": "베베드피노",
-          "norm_key": "베베드피노",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8318,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 13,
-          "keyword": "눈썰매",
-          "norm_key": "눈썰매",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8319,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 14,
-          "keyword": "실바니안",
-          "norm_key": "실바니안",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8320,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 15,
-          "keyword": "나이키키즈패딩",
-          "norm_key": "나이키키즈패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8321,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 16,
-          "keyword": "돌반지",
-          "norm_key": "돌반지",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8322,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 17,
-          "keyword": "우드퍼즐",
-          "norm_key": "우드퍼즐",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8323,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 18,
-          "keyword": "포켓몬30주년카드",
-          "norm_key": "포켓몬30주년카드",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8324,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 19,
-          "keyword": "베베드피노패딩",
-          "norm_key": "베베드피노패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8325,
-          "date": "2026-12-31",
-          "category": "출산/육아",
-          "rank": 20,
-          "keyword": "키즈부츠",
-          "norm_key": "키즈부츠",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8206,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션의류",
           "rank": 1,
-          "keyword": "에르노패딩",
-          "norm_key": "에르노패딩",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8207,
-          "date": "2026-12-31",
-          "category": "패션의류",
-          "rank": 2,
           "keyword": "몽클레어패딩",
           "norm_key": "몽클레어패딩",
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8208,
+          "id": null,
+          "date": "2026-12-31",
+          "category": "패션의류",
+          "rank": 2,
+          "keyword": "에르노패딩",
+          "norm_key": "에르노패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
           "date": "2026-12-31",
           "category": "패션의류",
           "rank": 3,
@@ -55581,7 +54299,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8209,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션의류",
           "rank": 4,
@@ -55590,7 +54308,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8210,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션의류",
           "rank": 5,
@@ -55599,7 +54317,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8211,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션의류",
           "rank": 6,
@@ -55608,7 +54326,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8212,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션의류",
           "rank": 7,
@@ -55617,43 +54335,43 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8213,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션의류",
           "rank": 8,
-          "keyword": "에고이스트",
-          "norm_key": "에고이스트",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8214,
-          "date": "2026-12-31",
-          "category": "패션의류",
-          "rank": 9,
-          "keyword": "여자무스탕",
-          "norm_key": "여자무스탕",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8215,
-          "date": "2026-12-31",
-          "category": "패션의류",
-          "rank": 10,
           "keyword": "여성패딩바지",
           "norm_key": "여성패딩바지",
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8216,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션의류",
-          "rank": 11,
+          "rank": 9,
+          "keyword": "에고이스트",
+          "norm_key": "에고이스트",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "패션의류",
+          "rank": 10,
           "keyword": "뉴발란스패딩",
           "norm_key": "뉴발란스패딩",
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8217,
+          "id": null,
+          "date": "2026-12-31",
+          "category": "패션의류",
+          "rank": 11,
+          "keyword": "여자무스탕",
+          "norm_key": "여자무스탕",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
           "date": "2026-12-31",
           "category": "패션의류",
           "rank": 12,
@@ -55662,16 +54380,16 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8218,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션의류",
           "rank": 13,
-          "keyword": "여성코트",
-          "norm_key": "여성코트",
+          "keyword": "에고이스트패딩",
+          "norm_key": "에고이스트패딩",
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8219,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션의류",
           "rank": 14,
@@ -55680,16 +54398,16 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8220,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션의류",
           "rank": 15,
-          "keyword": "에고이스트패딩",
-          "norm_key": "에고이스트패딩",
+          "keyword": "여성코트",
+          "norm_key": "여성코트",
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8221,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션의류",
           "rank": 16,
@@ -55698,25 +54416,25 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8222,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션의류",
           "rank": 17,
-          "keyword": "올리비아로렌",
-          "norm_key": "올리비아로렌",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8223,
-          "date": "2026-12-31",
-          "category": "패션의류",
-          "rank": 18,
           "keyword": "잇미샤코트",
           "norm_key": "잇미샤코트",
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8224,
+          "id": null,
+          "date": "2026-12-31",
+          "category": "패션의류",
+          "rank": 18,
+          "keyword": "올리비아로렌",
+          "norm_key": "올리비아로렌",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
           "date": "2026-12-31",
           "category": "패션의류",
           "rank": 19,
@@ -55725,16 +54443,16 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8225,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션의류",
           "rank": 20,
-          "keyword": "캐시미어코트",
-          "norm_key": "캐시미어코트",
+          "keyword": "원피스",
+          "norm_key": "원피스",
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8226,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션잡화",
           "rank": 1,
@@ -55743,7 +54461,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8227,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션잡화",
           "rank": 2,
@@ -55752,7 +54470,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8228,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션잡화",
           "rank": 3,
@@ -55761,7 +54479,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8229,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션잡화",
           "rank": 4,
@@ -55770,25 +54488,25 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8230,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션잡화",
           "rank": 5,
-          "keyword": "14k귀걸이",
-          "norm_key": "14k귀걸이",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8231,
-          "date": "2026-12-31",
-          "category": "패션잡화",
-          "rank": 6,
           "keyword": "뉴발란스운동화",
           "norm_key": "뉴발란스운동화",
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8232,
+          "id": null,
+          "date": "2026-12-31",
+          "category": "패션잡화",
+          "rank": 6,
+          "keyword": "14k귀걸이",
+          "norm_key": "14k귀걸이",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
           "date": "2026-12-31",
           "category": "패션잡화",
           "rank": 7,
@@ -55797,25 +54515,25 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8233,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션잡화",
           "rank": 8,
-          "keyword": "어그슬리퍼",
-          "norm_key": "어그슬리퍼",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8234,
-          "date": "2026-12-31",
-          "category": "패션잡화",
-          "rank": 9,
           "keyword": "백팩",
           "norm_key": "백팩",
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8235,
+          "id": null,
+          "date": "2026-12-31",
+          "category": "패션잡화",
+          "rank": 9,
+          "keyword": "어그슬리퍼",
+          "norm_key": "어그슬리퍼",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
           "date": "2026-12-31",
           "category": "패션잡화",
           "rank": 10,
@@ -55824,7 +54542,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8236,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션잡화",
           "rank": 11,
@@ -55833,7 +54551,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8237,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션잡화",
           "rank": 12,
@@ -55842,25 +54560,25 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8238,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션잡화",
           "rank": 13,
-          "keyword": "캐리어",
-          "norm_key": "캐리어",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8239,
-          "date": "2026-12-31",
-          "category": "패션잡화",
-          "rank": 14,
           "keyword": "호카운동화",
           "norm_key": "호카운동화",
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8240,
+          "id": null,
+          "date": "2026-12-31",
+          "category": "패션잡화",
+          "rank": 14,
+          "keyword": "캐리어",
+          "norm_key": "캐리어",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
           "date": "2026-12-31",
           "category": "패션잡화",
           "rank": 15,
@@ -55869,16 +54587,16 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8241,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션잡화",
           "rank": 16,
-          "keyword": "셀린느가방",
-          "norm_key": "셀린느가방",
+          "keyword": "14k목걸이",
+          "norm_key": "14k목걸이",
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8242,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션잡화",
           "rank": 17,
@@ -55887,34 +54605,34 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8243,
+          "id": null,
           "date": "2026-12-31",
           "category": "패션잡화",
           "rank": 18,
+          "keyword": "셀린느가방",
+          "norm_key": "셀린느가방",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "패션잡화",
+          "rank": 19,
+          "keyword": "카드지갑",
+          "norm_key": "카드지갑",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "패션잡화",
+          "rank": 20,
           "keyword": "루이비통가방",
           "norm_key": "루이비통가방",
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8244,
-          "date": "2026-12-31",
-          "category": "패션잡화",
-          "rank": 19,
-          "keyword": "크로스백",
-          "norm_key": "크로스백",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8245,
-          "date": "2026-12-31",
-          "category": "패션잡화",
-          "rank": 20,
-          "keyword": "14k목걸이",
-          "norm_key": "14k목걸이",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8246,
+          "id": null,
           "date": "2026-12-31",
           "category": "화장품/미용",
           "rank": 1,
@@ -55923,7 +54641,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8247,
+          "id": null,
           "date": "2026-12-31",
           "category": "화장품/미용",
           "rank": 2,
@@ -55932,7 +54650,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8248,
+          "id": null,
           "date": "2026-12-31",
           "category": "화장품/미용",
           "rank": 3,
@@ -55941,7 +54659,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8249,
+          "id": null,
           "date": "2026-12-31",
           "category": "화장품/미용",
           "rank": 4,
@@ -55950,7 +54668,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8250,
+          "id": null,
           "date": "2026-12-31",
           "category": "화장품/미용",
           "rank": 5,
@@ -55959,7 +54677,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8251,
+          "id": null,
           "date": "2026-12-31",
           "category": "화장품/미용",
           "rank": 6,
@@ -55968,7 +54686,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8252,
+          "id": null,
           "date": "2026-12-31",
           "category": "화장품/미용",
           "rank": 7,
@@ -55977,7 +54695,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8253,
+          "id": null,
           "date": "2026-12-31",
           "category": "화장품/미용",
           "rank": 8,
@@ -55986,7 +54704,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8254,
+          "id": null,
           "date": "2026-12-31",
           "category": "화장품/미용",
           "rank": 9,
@@ -55995,7 +54713,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8255,
+          "id": null,
           "date": "2026-12-31",
           "category": "화장품/미용",
           "rank": 10,
@@ -56004,7 +54722,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8256,
+          "id": null,
           "date": "2026-12-31",
           "category": "화장품/미용",
           "rank": 11,
@@ -56013,25 +54731,25 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8257,
+          "id": null,
           "date": "2026-12-31",
           "category": "화장품/미용",
           "rank": 12,
-          "keyword": "톰포드블랙오키드",
-          "norm_key": "톰포드블랙오키드",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8258,
-          "date": "2026-12-31",
-          "category": "화장품/미용",
-          "rank": 13,
           "keyword": "세포랩에센스",
           "norm_key": "세포랩에센스",
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8259,
+          "id": null,
+          "date": "2026-12-31",
+          "category": "화장품/미용",
+          "rank": 13,
+          "keyword": "톰포드블랙오키드",
+          "norm_key": "톰포드블랙오키드",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
           "date": "2026-12-31",
           "category": "화장품/미용",
           "rank": 14,
@@ -56040,7 +54758,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8260,
+          "id": null,
           "date": "2026-12-31",
           "category": "화장품/미용",
           "rank": 15,
@@ -56049,7 +54767,7 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8261,
+          "id": null,
           "date": "2026-12-31",
           "category": "화장품/미용",
           "rank": 16,
@@ -56058,39 +54776,1299 @@
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8262,
+          "id": null,
           "date": "2026-12-31",
           "category": "화장품/미용",
           "rank": 17,
-          "keyword": "도브비누",
-          "norm_key": "도브비누",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8263,
-          "date": "2026-12-31",
-          "category": "화장품/미용",
-          "rank": 18,
-          "keyword": "디올립글로우",
-          "norm_key": "디올립글로우",
-          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
-        },
-        {
-          "id": 8264,
-          "date": "2026-12-31",
-          "category": "화장품/미용",
-          "rank": 19,
           "keyword": "헤라블랙쿠션",
           "norm_key": "헤라블랙쿠션",
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         },
         {
-          "id": 8265,
+          "id": null,
+          "date": "2026-12-31",
+          "category": "화장품/미용",
+          "rank": 18,
+          "keyword": "도브비누",
+          "norm_key": "도브비누",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "화장품/미용",
+          "rank": 19,
+          "keyword": "디올립글로우",
+          "norm_key": "디올립글로우",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
           "date": "2026-12-31",
           "category": "화장품/미용",
           "rank": 20,
           "keyword": "헤어스프레이",
           "norm_key": "헤어스프레이",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 1,
+          "keyword": "가습기",
+          "norm_key": "가습기",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 2,
+          "keyword": "비데",
+          "norm_key": "비데",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 3,
+          "keyword": "노트북",
+          "norm_key": "노트북",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 4,
+          "keyword": "냉장고",
+          "norm_key": "냉장고",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 5,
+          "keyword": "라디오",
+          "norm_key": "라디오",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 6,
+          "keyword": "전자레인지",
+          "norm_key": "전자레인지",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 7,
+          "keyword": "ai안경",
+          "norm_key": "ai안경",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 8,
+          "keyword": "김치냉장고",
+          "norm_key": "김치냉장고",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 9,
+          "keyword": "정수기",
+          "norm_key": "정수기",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 10,
+          "keyword": "에어프라이어",
+          "norm_key": "에어프라이어",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 11,
+          "keyword": "닌텐도스위치2",
+          "norm_key": "닌텐도스위치2",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 12,
+          "keyword": "무선청소기",
+          "norm_key": "무선청소기",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 13,
+          "keyword": "가열식가습기",
+          "norm_key": "가열식가습기",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 14,
+          "keyword": "쿠쿠압력밥솥",
+          "norm_key": "쿠쿠압력밥솥",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 15,
+          "keyword": "제습기",
+          "norm_key": "제습기",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 16,
+          "keyword": "공기청정기",
+          "norm_key": "공기청정기",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 17,
+          "keyword": "인덕션",
+          "norm_key": "인덕션",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 18,
+          "keyword": "로봇청소기",
+          "norm_key": "로봇청소기",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 19,
+          "keyword": "세탁기",
+          "norm_key": "세탁기",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "디지털/가전",
+          "rank": 20,
+          "keyword": "무전기",
+          "norm_key": "무전기",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 1,
+          "keyword": "행거",
+          "norm_key": "행거",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 2,
+          "keyword": "화장대",
+          "norm_key": "화장대",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 3,
+          "keyword": "식탁의자",
+          "norm_key": "식탁의자",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 4,
+          "keyword": "쇼파",
+          "norm_key": "쇼파",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 5,
+          "keyword": "책상",
+          "norm_key": "책상",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 6,
+          "keyword": "침대",
+          "norm_key": "침대",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 7,
+          "keyword": "식탁",
+          "norm_key": "식탁",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 8,
+          "keyword": "서랍장",
+          "norm_key": "서랍장",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 9,
+          "keyword": "침대프레임",
+          "norm_key": "침대프레임",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 10,
+          "keyword": "책장",
+          "norm_key": "책장",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 11,
+          "keyword": "파티션",
+          "norm_key": "파티션",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 12,
+          "keyword": "옷장",
+          "norm_key": "옷장",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 13,
+          "keyword": "수납장",
+          "norm_key": "수납장",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 14,
+          "keyword": "현판",
+          "norm_key": "현판",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 15,
+          "keyword": "소파",
+          "norm_key": "소파",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 16,
+          "keyword": "의자",
+          "norm_key": "의자",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 17,
+          "keyword": "전신거울",
+          "norm_key": "전신거울",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 18,
+          "keyword": "극세사이불",
+          "norm_key": "극세사이불",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 19,
+          "keyword": "벙커침대",
+          "norm_key": "벙커침대",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "가구/인테리어",
+          "rank": 20,
+          "keyword": "사이드테이블",
+          "norm_key": "사이드테이블",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 1,
+          "keyword": "초등학생책가방",
+          "norm_key": "초등학생책가방",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 2,
+          "keyword": "레고",
+          "norm_key": "레고",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 3,
+          "keyword": "키즈패딩",
+          "norm_key": "키즈패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 4,
+          "keyword": "포켓몬카드",
+          "norm_key": "포켓몬카드",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 5,
+          "keyword": "노스페이스키즈패딩",
+          "norm_key": "노스페이스키즈패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 6,
+          "keyword": "물티슈",
+          "norm_key": "물티슈",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 7,
+          "keyword": "키즈롱패딩",
+          "norm_key": "키즈롱패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 8,
+          "keyword": "뉴발란스키즈패딩",
+          "norm_key": "뉴발란스키즈패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 9,
+          "keyword": "아이스비스킷",
+          "norm_key": "아이스비스킷",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 10,
+          "keyword": "베베드피노",
+          "norm_key": "베베드피노",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 11,
+          "keyword": "뮤즈핑",
+          "norm_key": "뮤즈핑",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 12,
+          "keyword": "네파키즈패딩",
+          "norm_key": "네파키즈패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 13,
+          "keyword": "나이키키즈패딩",
+          "norm_key": "나이키키즈패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 14,
+          "keyword": "눈썰매",
+          "norm_key": "눈썰매",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 15,
+          "keyword": "돌반지",
+          "norm_key": "돌반지",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 16,
+          "keyword": "실바니안",
+          "norm_key": "실바니안",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 17,
+          "keyword": "우드퍼즐",
+          "norm_key": "우드퍼즐",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 18,
+          "keyword": "포켓몬30주년카드",
+          "norm_key": "포켓몬30주년카드",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 19,
+          "keyword": "베베드피노패딩",
+          "norm_key": "베베드피노패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "출산/육아",
+          "rank": 20,
+          "keyword": "베베숲물티슈",
+          "norm_key": "베베숲물티슈",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 1,
+          "keyword": "과메기",
+          "norm_key": "과메기",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 2,
+          "keyword": "해각포",
+          "norm_key": "해각포",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 3,
+          "keyword": "떡국떡",
+          "norm_key": "떡국떡",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 4,
+          "keyword": "오메가3",
+          "norm_key": "오메가3",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 5,
+          "keyword": "명가삼대떡집",
+          "norm_key": "명가삼대떡집",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 6,
+          "keyword": "사과",
+          "norm_key": "사과",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 7,
+          "keyword": "마그네슘",
+          "norm_key": "마그네슘",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 8,
+          "keyword": "닭가슴살",
+          "norm_key": "닭가슴살",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 9,
+          "keyword": "쌀20kg",
+          "norm_key": "쌀20kg",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 10,
+          "keyword": "귤",
+          "norm_key": "귤",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 11,
+          "keyword": "곱창김",
+          "norm_key": "곱창김",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 12,
+          "keyword": "젖산마그네슘",
+          "norm_key": "젖산마그네슘",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 13,
+          "keyword": "대게",
+          "norm_key": "대게",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 14,
+          "keyword": "귤10kg",
+          "norm_key": "귤10kg",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 15,
+          "keyword": "킹크랩",
+          "norm_key": "킹크랩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 16,
+          "keyword": "고구마",
+          "norm_key": "고구마",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 17,
+          "keyword": "꼬막",
+          "norm_key": "꼬막",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 18,
+          "keyword": "딸기",
+          "norm_key": "딸기",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 19,
+          "keyword": "레드향",
+          "norm_key": "레드향",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "식품",
+          "rank": 20,
+          "keyword": "유산균",
+          "norm_key": "유산균",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 1,
+          "keyword": "노스페이스패딩",
+          "norm_key": "노스페이스패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 2,
+          "keyword": "롱패딩",
+          "norm_key": "롱패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 3,
+          "keyword": "패딩",
+          "norm_key": "패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 4,
+          "keyword": "핫팩",
+          "norm_key": "핫팩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 5,
+          "keyword": "등산화",
+          "norm_key": "등산화",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 6,
+          "keyword": "아이젠",
+          "norm_key": "아이젠",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 7,
+          "keyword": "k2패딩",
+          "norm_key": "k2패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 8,
+          "keyword": "디스커버리패딩",
+          "norm_key": "디스커버리패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 9,
+          "keyword": "여성패딩",
+          "norm_key": "여성패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 10,
+          "keyword": "스노우피크패딩",
+          "norm_key": "스노우피크패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 11,
+          "keyword": "아이더패딩",
+          "norm_key": "아이더패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 12,
+          "keyword": "여성롱패딩",
+          "norm_key": "여성롱패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 13,
+          "keyword": "발열조끼",
+          "norm_key": "발열조끼",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 14,
+          "keyword": "여자롱패딩",
+          "norm_key": "여자롱패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 15,
+          "keyword": "노스페이스롱패딩",
+          "norm_key": "노스페이스롱패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 16,
+          "keyword": "넥워머",
+          "norm_key": "넥워머",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 17,
+          "keyword": "블랙야크패딩",
+          "norm_key": "블랙야크패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 18,
+          "keyword": "디스커버리롱패딩",
+          "norm_key": "디스커버리롱패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 19,
+          "keyword": "네파패딩",
+          "norm_key": "네파패딩",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "스포츠/레저",
+          "rank": 20,
+          "keyword": "트레킹화",
+          "norm_key": "트레킹화",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 1,
+          "keyword": "텀블러",
+          "norm_key": "텀블러",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 2,
+          "keyword": "빨래건조대",
+          "norm_key": "빨래건조대",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 3,
+          "keyword": "다이어리",
+          "norm_key": "다이어리",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 4,
+          "keyword": "멀티탭",
+          "norm_key": "멀티탭",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 5,
+          "keyword": "졸업식꽃다발",
+          "norm_key": "졸업식꽃다발",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 6,
+          "keyword": "2027탁상달력",
+          "norm_key": "2027탁상달력",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 7,
+          "keyword": "스노우체인",
+          "norm_key": "스노우체인",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 8,
+          "keyword": "보온도시락",
+          "norm_key": "보온도시락",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 9,
+          "keyword": "난방텐트",
+          "norm_key": "난방텐트",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 10,
+          "keyword": "금고",
+          "norm_key": "금고",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 11,
+          "keyword": "수건",
+          "norm_key": "수건",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 12,
+          "keyword": "2027다이어리",
+          "norm_key": "2027다이어리",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 13,
+          "keyword": "안마의자",
+          "norm_key": "안마의자",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 14,
+          "keyword": "졸업꽃다발",
+          "norm_key": "졸업꽃다발",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 15,
+          "keyword": "꽃다발",
+          "norm_key": "꽃다발",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 16,
+          "keyword": "가계부",
+          "norm_key": "가계부",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 17,
+          "keyword": "스타벅스텀블러",
+          "norm_key": "스타벅스텀블러",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 18,
+          "keyword": "벽걸이달력",
+          "norm_key": "벽걸이달력",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 19,
+          "keyword": "분리수거함",
+          "norm_key": "분리수거함",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "생활/건강",
+          "rank": 20,
+          "keyword": "식기건조대",
+          "norm_key": "식기건조대",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 1,
+          "keyword": "대마도배편",
+          "norm_key": "대마도배편",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 2,
+          "keyword": "장기렌트",
+          "norm_key": "장기렌트",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 3,
+          "keyword": "생화꽃다발",
+          "norm_key": "생화꽃다발",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 4,
+          "keyword": "부산후쿠오카배편",
+          "norm_key": "부산후쿠오카배편",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 5,
+          "keyword": "혜화연극",
+          "norm_key": "혜화연극",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 6,
+          "keyword": "자동차리스",
+          "norm_key": "자동차리스",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 7,
+          "keyword": "신세계상품권",
+          "norm_key": "신세계상품권",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 8,
+          "keyword": "구글기프트카드",
+          "norm_key": "구글기프트카드",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 9,
+          "keyword": "졸업식꽃다발",
+          "norm_key": "졸업식꽃다발",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 10,
+          "keyword": "일본여행",
+          "norm_key": "일본여행",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 11,
+          "keyword": "cgv팝콘",
+          "norm_key": "cgv팝콘",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 12,
+          "keyword": "전주한옥마을숙소",
+          "norm_key": "전주한옥마을숙소",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 13,
+          "keyword": "이심",
+          "norm_key": "이심",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 14,
+          "keyword": "투썸케이크",
+          "norm_key": "투썸케이크",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 15,
+          "keyword": "꽃다발",
+          "norm_key": "꽃다발",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 16,
+          "keyword": "파리바게트케이크",
+          "norm_key": "파리바게트케이크",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 17,
+          "keyword": "투썸스초생",
+          "norm_key": "투썸스초생",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 18,
+          "keyword": "화환",
+          "norm_key": "화환",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 19,
+          "keyword": "후쿠오카배편",
+          "norm_key": "후쿠오카배편",
+          "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
+        },
+        {
+          "id": null,
+          "date": "2026-12-31",
+          "category": "여가/생활편의",
+          "rank": 20,
+          "keyword": "국내기차여행",
+          "norm_key": "국내기차여행",
           "source_url": "https://datalab.naver.com/shoppingInsight/sCategory.naver"
         }
       ]
@@ -57247,909 +57225,624 @@
     {
       "source": "google",
       "date": "2026-12-31",
-      "status": "partial",
-      "period_label": "지난 24시간",
-      "source_url": "https://trends.google.co.kr/trending?geo=KR",
-      "note": "원천 급상승 첫 페이지 25개만 확인(최대 50개 중), 다음 페이지 이동 불가. 쇼핑 상품 신호는 제외 규칙 통과 항목 없음, 씨앗 Explore 연관 급상승은 검증 가능 형태로 확인 못함. 수치는 구글 표시 대략 구간·증가율이며 절대 검색수가 아님, 상대 지수 미표시로 null.",
+      "status": "success",
+      "period_label": "급상승 검색어 (RSS)",
+      "source_url": "https://trends.google.com/trending/rss?geo=KR",
+      "note": "구글 트렌드 한국 급상승 검색어 RSS. 대략 구간 표기는 표시 그대로이며 절대 검색수가 아닙니다.",
       "collected_at": "2026-12-31",
       "entries": [
         {
-          "id": 76,
+          "id": null,
           "source": "google",
           "date": "2026-12-31",
           "kind": "rising",
           "rank": 1,
-          "keyword": "새해 전야",
-          "norm_key": "새해전야",
-          "category": "행사",
-          "growth_label": "구글 표시 대략 구간: 5만+ · 1,000%",
+          "keyword": "박용진",
+          "norm_key": "박용진",
+          "category": null,
+          "growth_label": "200+",
           "interest_index": null,
           "view_label": null,
-          "detail": "활성 · 8시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
+          "detail": "[전격시사] 박용진 규제합리화위원회 부위원장 - “안전성 전제로 FSD 국내 도입 허용해야 내년 자율주행 특구 속도 낼 것” 미국도 중국도 자율주행 중 우리나라는 언제?",
+          "source_url": "https://trends.google.com/trending/rss?geo=KR"
         },
         {
-          "id": 77,
+          "id": null,
           "source": "google",
           "date": "2026-12-31",
           "kind": "rising",
           "rank": 2,
-          "keyword": "테슬라",
-          "norm_key": "테슬라",
-          "category": "기업/자동차",
-          "growth_label": "구글 표시 대략 구간: 2만+ · 1,000%",
+          "keyword": "이서진",
+          "norm_key": "이서진",
+          "category": null,
+          "growth_label": "1000+",
           "interest_index": null,
           "view_label": null,
-          "detail": "활성 · 20시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
+          "detail": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
+          "source_url": "https://trends.google.com/trending/rss?geo=KR"
         },
         {
-          "id": 78,
+          "id": null,
           "source": "google",
           "date": "2026-12-31",
           "kind": "rising",
           "rank": 3,
-          "keyword": "서인영",
-          "norm_key": "서인영",
-          "category": "연예",
-          "growth_label": "구글 표시 대략 구간: 5만+ · 1,000%",
+          "keyword": "담보 대출",
+          "norm_key": "담보대출",
+          "category": null,
+          "growth_label": "1000+",
           "interest_index": null,
           "view_label": null,
-          "detail": "활성 · 19시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
+          "detail": "KB국민은행, 1월부터 모기지보험·대환대출 재개",
+          "source_url": "https://trends.google.com/trending/rss?geo=KR"
         },
         {
-          "id": 79,
+          "id": null,
           "source": "google",
           "date": "2026-12-31",
           "kind": "rising",
           "rank": 4,
-          "keyword": "맨유 대 선덜랜드",
-          "norm_key": "맨유대선덜랜드",
-          "category": "스포츠",
-          "growth_label": "구글 표시 대략 구간: 2만+ · 1,000%",
+          "keyword": "енпф",
+          "norm_key": "енпф",
+          "category": null,
+          "growth_label": "100+",
           "interest_index": null,
           "view_label": null,
-          "detail": "활성 · 4시간 전 · 외 1개",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
+          "detail": "ИНФОРМАЦИОННОЕ СООБЩЕНИЕ",
+          "source_url": "https://trends.google.com/trending/rss?geo=KR"
         },
         {
-          "id": 80,
+          "id": null,
           "source": "google",
           "date": "2026-12-31",
           "kind": "rising",
           "rank": 5,
-          "keyword": "김태희",
-          "norm_key": "김태희",
-          "category": "연예",
-          "growth_label": "구글 표시 대략 구간: 1만+ · 1,000%",
+          "keyword": "골프장",
+          "norm_key": "골프장",
+          "category": null,
+          "growth_label": "500+",
           "interest_index": null,
           "view_label": null,
-          "detail": "활성 · 14시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
+          "detail": "“아차, 캐디피!” 첫 티샷 앞두고 ATM으로 뛰는 골퍼들…이젠 카드 가능?",
+          "source_url": "https://trends.google.com/trending/rss?geo=KR"
         },
         {
-          "id": 81,
+          "id": null,
           "source": "google",
           "date": "2026-12-31",
           "kind": "rising",
           "rank": 6,
-          "keyword": "성북구",
-          "norm_key": "성북구",
-          "category": "지역",
-          "growth_label": "구글 표시 대략 구간: 1만+ · 1,000%",
+          "keyword": "삼성 갤럭시 z 시리즈",
+          "norm_key": "삼성갤럭시z시리즈",
+          "category": null,
+          "growth_label": "2000+",
           "interest_index": null,
           "view_label": null,
-          "detail": "활성 · 12시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
+          "detail": "삼성전자, 첫 슬라이더블폰 '갤럭시Z플렉스' 출격",
+          "source_url": "https://trends.google.com/trending/rss?geo=KR"
         },
         {
-          "id": 82,
+          "id": null,
           "source": "google",
           "date": "2026-12-31",
           "kind": "rising",
           "rank": 7,
-          "keyword": "뉴스",
-          "norm_key": "뉴스",
-          "category": "뉴스",
-          "growth_label": "구글 표시 대략 구간: 5만+ · 1,000%",
+          "keyword": "t1",
+          "norm_key": "t1",
+          "category": null,
+          "growth_label": "100+",
           "interest_index": null,
           "view_label": null,
-          "detail": "활성 · 12시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
+          "detail": null,
+          "source_url": "https://trends.google.com/trending/rss?geo=KR"
         },
         {
-          "id": 83,
+          "id": null,
           "source": "google",
           "date": "2026-12-31",
           "kind": "rising",
           "rank": 8,
-          "keyword": "애스턴 빌라 대 리버풀",
-          "norm_key": "애스턴빌라대리버풀",
-          "category": "스포츠",
-          "growth_label": "구글 표시 대략 구간: 5천+ · 1,000%",
+          "keyword": "한국투자공사",
+          "norm_key": "한국투자공사",
+          "category": null,
+          "growth_label": "200+",
           "interest_index": null,
           "view_label": null,
-          "detail": "활성 · 3시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
+          "detail": "한은·예보 등 노조 광화문 집결…\"이전 철회\" 촉구",
+          "source_url": "https://trends.google.com/trending/rss?geo=KR"
         },
         {
-          "id": 84,
+          "id": null,
           "source": "google",
           "date": "2026-12-31",
           "kind": "rising",
           "rank": 9,
-          "keyword": "미스터 트롯 4",
-          "norm_key": "미스터트롯4",
-          "category": "방송",
-          "growth_label": "구글 표시 대략 구간: 2만+ · 1,000%",
+          "keyword": "최가온",
+          "norm_key": "최가온",
+          "category": null,
+          "growth_label": "200+",
           "interest_index": null,
           "view_label": null,
-          "detail": "활성 · 12시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
+          "detail": "[2026 연말 결산③] 동계올림픽부터 월드컵·아시안게임까지…한국 스포츠 '희비교차'",
+          "source_url": "https://trends.google.com/trending/rss?geo=KR"
         },
         {
-          "id": 85,
+          "id": null,
           "source": "google",
           "date": "2026-12-31",
           "kind": "rising",
           "rank": 10,
-          "keyword": "부모",
-          "norm_key": "부모",
-          "category": "일반",
-          "growth_label": "구글 표시 대략 구간: 1만+ · 1,000%",
+          "keyword": "광고",
+          "norm_key": "광고",
+          "category": null,
+          "growth_label": "200+",
           "interest_index": null,
           "view_label": null,
-          "detail": "활성 · 17시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
-        },
-        {
-          "id": 86,
-          "source": "google",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 11,
-          "keyword": "혈당",
-          "norm_key": "혈당",
-          "category": "건강",
-          "growth_label": "구글 표시 대략 구간: 5천+ · 1,000%",
-          "interest_index": null,
-          "view_label": null,
-          "detail": "활성 · 10시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
-        },
-        {
-          "id": 87,
-          "source": "google",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 12,
-          "keyword": "풀럼 대 아스널",
-          "norm_key": "풀럼대아스널",
-          "category": "스포츠",
-          "growth_label": "구글 표시 대략 구간: 5천+ · 1,000%",
-          "interest_index": null,
-          "view_label": null,
-          "detail": "활성 · 4시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
-        },
-        {
-          "id": 88,
-          "source": "google",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 13,
-          "keyword": "사찰",
-          "norm_key": "사찰",
-          "category": "종교/장소",
-          "growth_label": "구글 표시 대략 구간: 5천+ · 1,000%",
-          "interest_index": null,
-          "view_label": null,
-          "detail": "활성 · 8시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
-        },
-        {
-          "id": 89,
-          "source": "google",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 14,
-          "keyword": "추미애",
-          "norm_key": "추미애",
-          "category": "정치",
-          "growth_label": "구글 표시 대략 구간: 1만+ · 1,000%",
-          "interest_index": null,
-          "view_label": null,
-          "detail": "활성 · 18시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
-        },
-        {
-          "id": 90,
-          "source": "google",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 15,
-          "keyword": "주호영",
-          "norm_key": "주호영",
-          "category": "정치",
-          "growth_label": "구글 표시 대략 구간: 5천+ · 1,000%",
-          "interest_index": null,
-          "view_label": null,
-          "detail": "활성 · 12시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
-        },
-        {
-          "id": 91,
-          "source": "google",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 16,
-          "keyword": "입스위치 대 첼시",
-          "norm_key": "입스위치대첼시",
-          "category": "스포츠",
-          "growth_label": "구글 표시 대략 구간: 2천+ · 1,000%",
-          "interest_index": null,
-          "view_label": null,
-          "detail": "활성 · 3시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
-        },
-        {
-          "id": 92,
-          "source": "google",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 17,
-          "keyword": "권희동",
-          "norm_key": "권희동",
-          "category": "인물",
-          "growth_label": "구글 표시 대략 구간: 2천+ · 1,000%",
-          "interest_index": null,
-          "view_label": null,
-          "detail": "활성 · 2시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
-        },
-        {
-          "id": 93,
-          "source": "google",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 18,
-          "keyword": "성심당",
-          "norm_key": "성심당",
-          "category": "식품/베이커리",
-          "growth_label": "구글 표시 대략 구간: 5천+ · 1,000%",
-          "interest_index": null,
-          "view_label": null,
-          "detail": "활성 · 19시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
-        },
-        {
-          "id": 94,
-          "source": "google",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 19,
-          "keyword": "이정현 검찰 총장",
-          "norm_key": "이정현검찰총장",
-          "category": "정치/법조",
-          "growth_label": "구글 표시 대략 구간: 5천+ · 1,000%",
-          "interest_index": null,
-          "view_label": null,
-          "detail": "활성 · 13시간 전 · 외 1개",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
-        },
-        {
-          "id": 95,
-          "source": "google",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 20,
-          "keyword": "new year's eve",
-          "norm_key": "newyear'seve",
-          "category": "행사",
-          "growth_label": "구글 표시 대략 구간: 2천+ · 1,000%",
-          "interest_index": null,
-          "view_label": null,
-          "detail": "활성 · 7시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
-        },
-        {
-          "id": 96,
-          "source": "google",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 21,
-          "keyword": "김다예",
-          "norm_key": "김다예",
-          "category": "인물",
-          "growth_label": "구글 표시 대략 구간: 2천+ · 1,000%",
-          "interest_index": null,
-          "view_label": null,
-          "detail": "활성 · 11시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
-        },
-        {
-          "id": 97,
-          "source": "google",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 22,
-          "keyword": "상품",
-          "norm_key": "상품",
-          "category": "일반/쇼핑",
-          "growth_label": "구글 표시 대략 구간: 5천+ · 1,000%",
-          "interest_index": null,
-          "view_label": null,
-          "detail": "활성 · 20시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
-        },
-        {
-          "id": 98,
-          "source": "google",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 23,
-          "keyword": "한국외국어대학교 서울캠퍼스",
-          "norm_key": "한국외국어대학교서울캠퍼스",
-          "category": "교육",
-          "growth_label": "구글 표시 대략 구간: 5천+ · 1,000%",
-          "interest_index": null,
-          "view_label": null,
-          "detail": "활성 · 20시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
-        },
-        {
-          "id": 99,
-          "source": "google",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 24,
-          "keyword": "뉴캐슬 대 노팅엄 포레스트",
-          "norm_key": "뉴캐슬대노팅엄포레스트",
-          "category": "스포츠",
-          "growth_label": "구글 표시 대략 구간: 1천+ · 1,000%",
-          "interest_index": null,
-          "view_label": null,
-          "detail": "활성 · 4시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
-        },
-        {
-          "id": 100,
-          "source": "google",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 25,
-          "keyword": "삼전 닉스",
-          "norm_key": "삼전닉스",
-          "category": "주식/기업",
-          "growth_label": "구글 표시 대략 구간: 2천+ · 500%",
-          "interest_index": null,
-          "view_label": null,
-          "detail": "활성 · 2시간 전",
-          "source_url": "https://trends.google.co.kr/trending?geo=KR"
+          "detail": "여전히 묵묵히 토스트 굽는 ’알바생 이순채’…뜻밖의 ’유료 광고’ 정체",
+          "source_url": "https://trends.google.com/trending/rss?geo=KR"
         }
       ]
     },
     {
       "source": "youtube",
       "date": "2026-12-31",
-      "status": "partial",
-      "period_label": "최근 7일~30일 업로드·갱신 영상 검색 · 대한민국 (검색 인덱스 기준, 조회수 미표시)",
-      "source_url": null,
-      "note": "유튜브 트렌딩 원천 화면 직접 렌더링 못해 youtube.com 영상 웹 검색 결과로 수집, 조회수 미표시로 viewLabel 빈 문자열. 조회수는 영상 기준 수치이며 시장 수요 총량으로 환산하지 않음. growthLabel은 화면 표시 확인 못해 빈 문자열, 상대 시점은 detail에 기록.",
+      "period_label": "최근 7일 상품 관련 영상",
+      "source_url": "https://www.youtube.com/results?search_query=%EB%A6%AC%EB%B7%B0",
       "collected_at": "2026-12-31",
       "entries": [
         {
-          "id": 101,
+          "id": null,
           "source": "youtube",
           "date": "2026-12-31",
           "kind": "rising",
           "rank": 1,
-          "keyword": "가습기",
-          "norm_key": "가습기",
-          "category": "가전",
+          "keyword": "역겨워서 다 뱉어버린 상한 음식을 파는 역대급 쓰레기 식당",
+          "norm_key": "역겨워서다뱉어버린상한음식을파는역대급쓰레기식당",
+          "category": null,
           "growth_label": null,
           "interest_index": null,
-          "view_label": null,
-          "detail": "2026 겨울 가습기 성적표 가열식 vs 초음파 vs 복합식 5종 총정리 · 일반 영상 · 쿠팡 파트너스 고지 · Last Updated 11 days ago",
-          "source_url": "https://www.youtube.com/watch?v=uXrjOGLrWxA"
+          "view_label": "조회수 6,173,167회",
+          "detail": "빅페이스 BIGFACE · 2026-12-25T02:12:45Z",
+          "source_url": "https://www.youtube.com/watch?v=BR7TdXnriVg"
         },
         {
-          "id": 102,
+          "id": null,
           "source": "youtube",
           "date": "2026-12-31",
           "kind": "rising",
           "rank": 2,
-          "keyword": "전기매트",
-          "norm_key": "전기매트",
-          "category": "가전",
+          "keyword": "정체가 수상한 닥터 둠의 마지막 마녀",
+          "norm_key": "정체가수상한닥터둠의마지막마녀",
+          "category": null,
           "growth_label": null,
           "interest_index": null,
-          "view_label": null,
-          "detail": "한겨울 전기요 3종 비교 · 일반 영상 · 유료 프로모션 포함 · Last Updated 5 days ago",
-          "source_url": "https://www.youtube.com/watch?v=jeI7rqrcXYw"
+          "view_label": "조회수 1,438,990회",
+          "detail": "무비체인 · 2026-12-26T07:00:26Z",
+          "source_url": "https://www.youtube.com/watch?v=r7eTYJr9HiI"
         },
         {
-          "id": 103,
-          "source": "youtube",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 3,
-          "keyword": "보풀제거기",
-          "norm_key": "보풀제거기",
-          "category": "생활가전",
-          "growth_label": null,
-          "interest_index": null,
-          "view_label": null,
-          "detail": "겨울 니트·코트 보풀 고민 보풀제거기 vs 수동 브러시 비교 #Shorts · 쿠팡 파트너스 · Last Updated 1 day ago",
-          "source_url": "https://www.youtube.com/shorts/wwR2LW-g9gs"
-        },
-        {
-          "id": 104,
-          "source": "youtube",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 4,
-          "keyword": "대나무 온습도계",
-          "norm_key": "대나무온습도계",
-          "category": "생활용품",
-          "growth_label": null,
-          "interest_index": null,
-          "view_label": null,
-          "detail": "다이소 겨울 생활용품 BEST 5 · 일반 영상 · Last Updated 2 days ago",
-          "source_url": "https://www.youtube.com/watch?v=pQ-CKz2Gbrk"
-        },
-        {
-          "id": 105,
-          "source": "youtube",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 5,
-          "keyword": "단백질보충제",
-          "norm_key": "단백질보충제",
-          "category": "건강식품",
-          "growth_label": null,
-          "interest_index": null,
-          "view_label": null,
-          "detail": "2027년 단백질 보충제 리뷰 티어리스트 · 일반 영상 · Last Updated 2 days ago",
-          "source_url": "https://www.youtube.com/watch?v=a582Wj_MUeU"
-        },
-        {
-          "id": 106,
-          "source": "youtube",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 6,
-          "keyword": "유산균",
-          "norm_key": "유산균",
-          "category": "건강식품",
-          "growth_label": null,
-          "interest_index": null,
-          "view_label": null,
-          "detail": "유산균 추천 약사의 사요 vs 안사요 · 쇼츠 · Last Updated 7 days ago",
-          "source_url": "https://www.youtube.com/shorts/dm16moDUxEo"
-        },
-        {
-          "id": 107,
-          "source": "youtube",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 7,
-          "keyword": "오메가3",
-          "norm_key": "오메가3",
-          "category": "식품",
-          "growth_label": null,
-          "interest_index": null,
-          "view_label": null,
-          "detail": "약사가 오메가3 산다면 이 7개 중에 삽니다(광고X) · 쇼츠 · Last Updated 1 day ago",
-          "source_url": "https://www.youtube.com/shorts/CRpW8mADYvA"
-        },
-        {
-          "id": 108,
-          "source": "youtube",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 8,
-          "keyword": "콜라겐 젤리 스틱",
-          "norm_key": "콜라겐젤리스틱",
-          "category": "건강식품",
-          "growth_label": null,
-          "interest_index": null,
-          "view_label": null,
-          "detail": "타트체리 콜라겐 젤리 베스트 모음 · 일반 영상 · 쿠팡 파트너스 고지 · Last Updated 2 days ago",
-          "source_url": "https://www.youtube.com/watch?v=2AOH70gZN4c"
-        },
-        {
-          "id": 109,
-          "source": "youtube",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 9,
-          "keyword": "룸스프레이·드레스퍼퓸",
-          "norm_key": "룸스프레이·드레스퍼퓸",
-          "category": "생활용품",
-          "growth_label": null,
-          "interest_index": null,
-          "view_label": null,
-          "detail": "인기향 베스트5 #협찬 #드레스퍼퓸 #룸스프레이 · 쇼츠 · 협찬 표기 · Last Updated 5 days ago",
-          "source_url": "https://www.youtube.com/shorts/3qIdIz7euBI"
-        },
-        {
-          "id": 110,
-          "source": "youtube",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 10,
-          "keyword": "주방 청소용품",
-          "norm_key": "주방청소용품",
-          "category": "생활용품",
-          "growth_label": null,
-          "interest_index": null,
-          "view_label": null,
-          "detail": "다이소 주방 청소 꿀템 3가지 · 쇼츠 · Last Updated 1 day ago",
-          "source_url": "https://www.youtube.com/shorts/NiXwQyKLWFw"
-        },
-        {
-          "id": 111,
-          "source": "youtube",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 11,
-          "keyword": "짜먹는 홍삼",
-          "norm_key": "짜먹는홍삼",
-          "category": "건강식품",
-          "growth_label": null,
-          "interest_index": null,
-          "view_label": null,
-          "detail": "짜먹는홍삼 요즘 난리난 제품 모음 Top5 · 일반 영상 · 쿠팡파트너스 고지 · Last Updated 3 days ago",
-          "source_url": "https://www.youtube.com/watch?v=qWQZOEQdR7k"
-        },
-        {
-          "id": 112,
-          "source": "youtube",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 12,
-          "keyword": "겨울 네일 글리터젤",
-          "norm_key": "겨울네일글리터젤",
-          "category": "뷰티",
-          "growth_label": null,
-          "interest_index": null,
-          "view_label": null,
-          "detail": "겨울 네일 추천 골드 글리터젤 6종 발색 비교 · 쇼츠 · Last Updated 6 days ago",
-          "source_url": "https://www.youtube.com/shorts/BXZbPeN03x8"
-        },
-        {
-          "id": 113,
-          "source": "youtube",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 13,
-          "keyword": "속건조·장벽 케어 화장품",
-          "norm_key": "속건조·장벽케어화장품",
-          "category": "화장품/미용",
-          "growth_label": null,
-          "interest_index": null,
-          "view_label": null,
-          "detail": "2026 겨울 K-뷰티 속건조·장벽 케어 TOP 5 비교 · 일반 영상 · Last Updated 6 days ago",
-          "source_url": "https://www.youtube.com/watch?v=nLLUprqa7JE"
-        },
-        {
-          "id": 114,
-          "source": "youtube",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 14,
-          "keyword": "온열매트",
-          "norm_key": "온열매트",
-          "category": "가전",
-          "growth_label": null,
-          "interest_index": null,
-          "view_label": null,
-          "detail": "온열매트 방식부터 봐야 합니다 전기요·탄소매트·온수매트 TOP 3 · Last Updated 3 days ago",
-          "source_url": "https://www.youtube.com/watch?v=blkeb0TCfm8"
-        },
-        {
-          "id": 115,
-          "source": "youtube",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 15,
-          "keyword": "충전식 보풀제거기",
-          "norm_key": "충전식보풀제거기",
-          "category": "생활가전",
-          "growth_label": null,
-          "interest_index": null,
-          "view_label": null,
-          "detail": "6엽 칼날 LED 충전식 보풀 제거기 #Shorts · Last Updated 3 days ago",
-          "source_url": "https://www.youtube.com/shorts/97G7tw0Fuwo"
-        },
-        {
-          "id": 116,
-          "source": "youtube",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 16,
-          "keyword": "대청소·정리용품",
-          "norm_key": "대청소·정리용품",
-          "category": "생활용품",
-          "growth_label": null,
-          "interest_index": null,
-          "view_label": null,
-          "detail": "연말·새해맞이 다이소 대청소·정리 꿀템 5가지 #Shorts · Last Updated 2 days ago",
-          "source_url": "https://www.youtube.com/shorts/Bg_MfLhQNKw"
-        },
-        {
-          "id": 117,
-          "source": "youtube",
-          "date": "2026-12-31",
-          "kind": "rising",
-          "rank": 17,
-          "keyword": "주방저울",
-          "norm_key": "주방저울",
-          "category": "주방용품",
-          "growth_label": null,
-          "interest_index": null,
-          "view_label": null,
-          "detail": "주방저울 추천 TOP3 · 일반 영상 · [광고] 쿠팡 파트너스 고지 · Last Updated 4 days ago",
-          "source_url": "https://www.youtube.com/watch?v=LyASS8czC-U"
-        },
-        {
-          "id": 118,
-          "source": "youtube",
-          "date": "2026-12-31",
-          "kind": "shopping",
-          "rank": 1,
-          "keyword": "가열식 가습기",
-          "norm_key": "가열식가습기",
-          "category": "가전",
-          "growth_label": null,
-          "interest_index": null,
-          "view_label": null,
-          "detail": "가열식 가습기 7종 비교 · 일반 영상 · 노써치 · Last Updated 22 days ago",
-          "source_url": "https://www.youtube.com/watch?v=aL8BOn5J77Q"
-        },
-        {
-          "id": 119,
-          "source": "youtube",
-          "date": "2026-12-31",
-          "kind": "shopping",
-          "rank": 2,
-          "keyword": "전기장판·탄소매트",
-          "norm_key": "전기장판·탄소매트",
-          "category": "가전",
-          "growth_label": null,
-          "interest_index": null,
-          "view_label": null,
-          "detail": "2026 겨울 전기장판·탄소매트 성적표 5종 비교 · 쿠팡 파트너스 고지 · Last Updated 10 days ago",
-          "source_url": "https://www.youtube.com/watch?v=UouhVJ8vUJQ"
-        },
-        {
-          "id": 120,
+          "id": null,
           "source": "youtube",
           "date": "2026-12-31",
           "kind": "shopping",
           "rank": 3,
-          "keyword": "보풀제거기",
-          "norm_key": "보풀제거기",
-          "category": "생활가전",
+          "keyword": "마블이 공개한 모든 히어로들의 상황... ≪어벤져스: 둠스데이≫ 스포일러 리뷰 4탄 &amp; 떡밥 총정리",
+          "norm_key": "마블이공개한모든히어로들의상황...≪어벤져스:둠스데이≫스포일러리뷰4탄&amp;떡밥총정리",
+          "category": null,
           "growth_label": null,
           "interest_index": null,
-          "view_label": null,
-          "detail": "필립스 보풀제거기 GC-026 솔직 리뷰 · Last Updated 11 days ago",
-          "source_url": "https://www.youtube.com/watch?v=Rr9yG02h9aQ"
+          "view_label": "조회수 1,310,195회",
+          "detail": "무비띵크_Movie Think · 2026-12-24T09:02:36Z",
+          "source_url": "https://www.youtube.com/watch?v=Q0HFugKZjMU"
         },
         {
-          "id": 121,
+          "id": null,
           "source": "youtube",
           "date": "2026-12-31",
           "kind": "shopping",
           "rank": 4,
-          "keyword": "유산균",
-          "norm_key": "유산균",
-          "category": "건강식품",
+          "keyword": "《천천히 강렬하게》 리뷰 (ft. 드라마 취향 탐색전)",
+          "norm_key": "《천천히강렬하게》리뷰(ft.드라마취향탐색전)",
+          "category": null,
           "growth_label": null,
           "interest_index": null,
-          "view_label": null,
-          "detail": "유산균 고르는 법 · Last Updated 12 days ago",
-          "source_url": "https://www.youtube.com/watch?v=9ljkMMQ_Y4g"
+          "view_label": "조회수 1,129,994회",
+          "detail": "허간민 · 2026-12-24T09:00:11Z",
+          "source_url": "https://www.youtube.com/watch?v=R-uwSto5MbE"
         },
         {
-          "id": 122,
+          "id": null,
           "source": "youtube",
           "date": "2026-12-31",
           "kind": "shopping",
           "rank": 5,
-          "keyword": "고양이 츄르 간식",
-          "norm_key": "고양이츄르간식",
-          "category": "반려동물",
+          "keyword": "와...리뷰 말 안된다;; 리뷰 3000개중 2999개가 극찬인 ≪죽을 때까지 술 마시는 게임≫",
+          "norm_key": "와...리뷰말안된다;;리뷰3000개중2999개가극찬인≪죽을때까지술마시는게임≫",
+          "category": null,
           "growth_label": null,
           "interest_index": null,
-          "view_label": null,
-          "detail": "고양이 츄르 간식 세트 종결 리스트 · Last Updated 15 days ago",
-          "source_url": "https://www.youtube.com/watch?v=9i7rfumtBhk"
+          "view_label": "조회수 1,045,355회",
+          "detail": "혜안 · 2026-12-26T10:15:27Z",
+          "source_url": "https://www.youtube.com/watch?v=uZtSHz0aiTA"
         },
         {
-          "id": 123,
+          "id": null,
           "source": "youtube",
           "date": "2026-12-31",
           "kind": "shopping",
           "rank": 6,
-          "keyword": "텀블러",
-          "norm_key": "텀블러",
-          "category": "생활/건강",
+          "keyword": "요즘 sns에 뜨는 &#39;대반전 밤티쿠션&#39; 현실 리뷰",
+          "norm_key": "요즘sns에뜨는&#39;대반전밤티쿠션&#39;현실리뷰",
+          "category": null,
           "growth_label": null,
           "interest_index": null,
-          "view_label": null,
-          "detail": "빨대랑 직접 마시기 둘 다 가능 텀블러 · 쇼츠 · Last Updated 25 days ago",
-          "source_url": "https://www.youtube.com/shorts/K0revhhlv8s"
+          "view_label": "조회수 916,127회",
+          "detail": "이상한 과자가게  weird sweets shop · 2026-12-24T08:00:31Z",
+          "source_url": "https://www.youtube.com/watch?v=rGa2Z-ewp4Q"
         },
         {
-          "id": 124,
+          "id": null,
           "source": "youtube",
           "date": "2026-12-31",
-          "kind": "shopping",
+          "kind": "rising",
           "rank": 7,
-          "keyword": "콜라겐 젤리",
-          "norm_key": "콜라겐젤리",
-          "category": "건강식품",
+          "keyword": "테슬라에 대한 준환갑의 평가",
+          "norm_key": "테슬라에대한준환갑의평가",
+          "category": null,
           "growth_label": null,
           "interest_index": null,
-          "view_label": null,
-          "detail": "콜라겐 젤리 제대로 챙겨 먹자 · 쇼츠 · Last Updated 16 days ago",
-          "source_url": "https://www.youtube.com/shorts/I1WGKygZ6N4"
+          "view_label": "조회수 936,658회",
+          "detail": "와썹맨-Wassup Man · 2026-12-27T01:00:35Z",
+          "source_url": "https://www.youtube.com/watch?v=gKrrwgtM5Uk"
         },
         {
-          "id": 125,
+          "id": null,
           "source": "youtube",
           "date": "2026-12-31",
           "kind": "shopping",
           "rank": 8,
-          "keyword": "디퓨저·룸스프레이",
-          "norm_key": "디퓨저·룸스프레이",
-          "category": "생활용품",
+          "keyword": "남대문 스카프 아저씨가 남긴 인생 첫 리뷰 답글 #shorts",
+          "norm_key": "남대문스카프아저씨가남긴인생첫리뷰답글#shorts",
+          "category": null,
           "growth_label": null,
           "interest_index": null,
-          "view_label": null,
-          "detail": "방 컨셉에 따라 맞춘 디퓨저 6가지 · 공동구매 포함 · Last Updated 20 days ago",
-          "source_url": "https://www.youtube.com/watch?v=XrICiJO4u4k"
+          "view_label": "조회수 773,778회",
+          "detail": "월드 잼미니픽 · 2026-12-24T09:00:04Z",
+          "source_url": "https://www.youtube.com/watch?v=muAIIh2zRS0"
         },
         {
-          "id": 126,
+          "id": null,
           "source": "youtube",
           "date": "2026-12-31",
           "kind": "shopping",
           "rank": 9,
-          "keyword": "주방 꿀템",
-          "norm_key": "주방꿀템",
-          "category": "주방용품",
+          "keyword": "X같은 테무산 인피니티워 [어벤져스 : 둠스데이 리뷰 1부]",
+          "norm_key": "x같은테무산인피니티워[어벤져스:둠스데이리뷰1부]",
+          "category": null,
           "growth_label": null,
           "interest_index": null,
-          "view_label": null,
-          "detail": "주방 꿀템 3가지 · 쇼츠 · 공동구매 고지 · Last Updated 5 days ago",
-          "source_url": "https://www.youtube.com/shorts/IJqvfuG1DIo"
+          "view_label": "조회수 843,790회",
+          "detail": "김채호의 필름찢기 · 2026-12-25T10:12:10Z",
+          "source_url": "https://www.youtube.com/watch?v=cYY6m-6Jph8"
         },
         {
-          "id": 127,
+          "id": null,
           "source": "youtube",
           "date": "2026-12-31",
-          "kind": "shopping",
+          "kind": "rising",
           "rank": 10,
-          "keyword": "다이소 생활용품",
-          "norm_key": "다이소생활용품",
-          "category": "생활용품",
+          "keyword": "메가커피 이번에 진짜 실수한 거 같습니다.",
+          "norm_key": "메가커피이번에진짜실수한거같습니다.",
+          "category": null,
           "growth_label": null,
           "interest_index": null,
-          "view_label": null,
-          "detail": "다이소 26년 최고의 신상 추천템 · Last Updated 8 days ago",
-          "source_url": "https://www.youtube.com/watch?v=KyPGX8qI9Dc"
+          "view_label": "조회수 1,034,507회",
+          "detail": "흑백리뷰 · 2026-12-28T08:01:52Z",
+          "source_url": "https://www.youtube.com/watch?v=2NRt-8F62V8"
         },
         {
-          "id": 128,
+          "id": null,
           "source": "youtube",
           "date": "2026-12-31",
           "kind": "shopping",
           "rank": 11,
-          "keyword": "오메가3",
-          "norm_key": "오메가3",
-          "category": "식품",
+          "keyword": "네이버 스토어 리뷰 읽다 생계형 멘트 날린 스카프아저씨 #스카프아저씨 #남대문시장 #네이버스토어 #리뷰 #장사꾼 #쇼츠 #현실웃음 #유머 #개그 #개그맨 #장사의신 #서울 #한국",
+          "norm_key": "네이버스토어리뷰읽다생계형멘트날린스카프아저씨#스카프아저씨#남대문시장#네이버스토어#리뷰#장사꾼#쇼츠#현실웃음#유머#개그#개그맨#장사의신#서울#한국",
+          "category": null,
           "growth_label": null,
           "interest_index": null,
-          "view_label": null,
-          "detail": "오메가3 팩트체크 · Last Updated 7 days ago",
-          "source_url": "https://www.youtube.com/watch?v=2_3I3kMCKkc"
+          "view_label": "조회수 717,301회",
+          "detail": "오! 젤라 Oh! Zella · 2026-12-24T08:31:46Z",
+          "source_url": "https://www.youtube.com/watch?v=URdM4rORFIg"
         },
         {
-          "id": 129,
+          "id": null,
           "source": "youtube",
           "date": "2026-12-31",
-          "kind": "shopping",
+          "kind": "rising",
           "rank": 12,
-          "keyword": "텀블러 실리콘 부츠",
-          "norm_key": "텀블러실리콘부츠",
-          "category": "생활용품",
+          "keyword": "😡&#39;폭망&#39;한 2026 &#39;한국영화 7&#39;😱시원하게 말아 먹었다! #한국영화 #머프무비 #movie",
+          "norm_key": "😡&#39;폭망&#39;한2026&#39;한국영화7&#39;😱시원하게말아먹었다!#한국영화#머프무비#movie",
+          "category": null,
           "growth_label": null,
           "interest_index": null,
-          "view_label": null,
-          "detail": "텀블러 바닥 소음 잡는 꿀템 · 쇼츠 · 수수료 고지 · Last Updated 17 days ago",
-          "source_url": "https://www.youtube.com/shorts/kkJYoCgf94I"
+          "view_label": "조회수 766,481회",
+          "detail": "머프무비's 영화 뽀개기 · 2026-12-25T23:00:08Z",
+          "source_url": "https://www.youtube.com/watch?v=G-q2dSkA-OM"
         },
         {
-          "id": 130,
+          "id": null,
           "source": "youtube",
           "date": "2026-12-31",
-          "kind": "shopping",
+          "kind": "rising",
           "rank": 13,
-          "keyword": "싱크대 물막이",
-          "norm_key": "싱크대물막이",
-          "category": "주방용품",
+          "keyword": "안주 1티어",
+          "norm_key": "안주1티어",
+          "category": null,
           "growth_label": null,
           "interest_index": null,
-          "view_label": null,
-          "detail": "설거지 물튐 방지 주방용품 · 쇼츠 · Last Updated 11 days ago",
-          "source_url": "https://www.youtube.com/shorts/KwXFPqnQzyo"
+          "view_label": "조회수 743,599회",
+          "detail": "흑백리뷰 · 2026-12-27T07:45:32Z",
+          "source_url": "https://www.youtube.com/watch?v=hrAHgqRgn1Q"
         },
         {
-          "id": 131,
+          "id": null,
           "source": "youtube",
           "date": "2026-12-31",
           "kind": "shopping",
           "rank": 14,
-          "keyword": "충전식 손난로·핫팩",
-          "norm_key": "충전식손난로·핫팩",
-          "category": "생활용품",
+          "keyword": "충격적인 일본 편의점 간식 리뷰",
+          "norm_key": "충격적인일본편의점간식리뷰",
+          "category": null,
           "growth_label": null,
           "interest_index": null,
-          "view_label": null,
-          "detail": "다이소 겨울 방한 꿀템 TOP4 충전식 손난로·핫팩 포함 · 쇼츠 · Last Updated 7 days ago",
-          "source_url": "https://www.youtube.com/shorts/QGQFwJJNjC0"
+          "view_label": "조회수 642,631회",
+          "detail": "돼끼 baby_pig_rabbit · 2026-12-26T10:32:16Z",
+          "source_url": "https://www.youtube.com/watch?v=RQFuiOjJfJ8"
         },
         {
-          "id": 132,
+          "id": null,
           "source": "youtube",
           "date": "2026-12-31",
-          "kind": "shopping",
+          "kind": "rising",
           "rank": 15,
-          "keyword": "반려동물 영양제·간식",
-          "norm_key": "반려동물영양제·간식",
-          "category": "반려동물",
+          "keyword": "500만원 짜리 치이카와 굿즈 만들기..#먼작귀 #치이카와 #굿즈 #만들기",
+          "norm_key": "500만원짜리치이카와굿즈만들기..#먼작귀#치이카와#굿즈#만들기",
+          "category": null,
           "growth_label": null,
           "interest_index": null,
-          "view_label": null,
-          "detail": "강아지·고양이 간식 할인 프로모션 고지 · Last Updated 7 days ago",
-          "source_url": "https://www.youtube.com/watch?v=CfAdBJyxdEc"
+          "view_label": "조회수 581,896회",
+          "detail": "다햄 · 2026-12-25T11:32:05Z",
+          "source_url": "https://www.youtube.com/watch?v=uWQ-URZapug"
         },
         {
-          "id": 133,
+          "id": null,
           "source": "youtube",
           "date": "2026-12-31",
           "kind": "shopping",
           "rank": 16,
-          "keyword": "프라이팬",
-          "norm_key": "프라이팬",
-          "category": "주방용품",
+          "keyword": "언박싱 레전드 모음 ㅋㅋㅋㅋ",
+          "norm_key": "언박싱레전드모음ㅋㅋㅋㅋ",
+          "category": null,
           "growth_label": null,
           "interest_index": null,
-          "view_label": null,
-          "detail": "12월 신제품 프라이팬 솔직 정리 · 쇼츠 · 쿠팡 파트너스 고지 · Last Updated 11 days ago",
-          "source_url": "https://www.youtube.com/shorts/mtfQMqDr6fg"
+          "view_label": "조회수 950,210회",
+          "detail": "지구썰이야기 · 2026-12-29T08:00:07Z",
+          "source_url": "https://www.youtube.com/watch?v=dtP4gUqH7Mg"
         },
         {
-          "id": 134,
+          "id": null,
+          "source": "youtube",
+          "date": "2026-12-31",
+          "kind": "rising",
+          "rank": 17,
+          "keyword": "INSANE Christmas Unboxing... #shorts",
+          "norm_key": "insanechristmasunboxing...#shorts",
+          "category": null,
+          "growth_label": null,
+          "interest_index": null,
+          "view_label": "조회수 911,473회",
+          "detail": "TechJoyce · 2026-12-29T15:10:08Z",
+          "source_url": "https://www.youtube.com/watch?v=qDZDwicRROw"
+        },
+        {
+          "id": null,
+          "source": "youtube",
+          "date": "2026-12-31",
+          "kind": "rising",
+          "rank": 18,
+          "keyword": "⌨️DANDY’S WORLD blind box #unboxing #roblox #dandy #dandysworld #dandysworldroblox #papercraft #diy",
+          "norm_key": "⌨️dandy’sworldblindbox#unboxing#roblox#dandy#dandysworld#dandysworldroblox#papercraft#diy",
+          "category": null,
+          "growth_label": null,
+          "interest_index": null,
+          "view_label": "조회수 917,609회",
+          "detail": "JelamieneChan · 2026-12-26T11:49:35Z",
+          "source_url": "https://www.youtube.com/watch?v=DHKRFSDg19Q"
+        },
+        {
+          "id": null,
+          "source": "youtube",
+          "date": "2026-12-31",
+          "kind": "rising",
+          "rank": 19,
+          "keyword": "산타할아버지 나한테 왜이래 ㅋㅋ",
+          "norm_key": "산타할아버지나한테왜이래ㅋㅋ",
+          "category": null,
+          "growth_label": null,
+          "interest_index": null,
+          "view_label": "조회수 599,551회",
+          "detail": "뽀마미 · 2026-12-26T08:22:47Z",
+          "source_url": "https://www.youtube.com/watch?v=kwtcV9Ba_Kk"
+        },
+        {
+          "id": null,
           "source": "youtube",
           "date": "2026-12-31",
           "kind": "shopping",
-          "rank": 17,
-          "keyword": "아이디어 생활용품 언박싱",
-          "norm_key": "아이디어생활용품언박싱",
-          "category": "생활용품",
+          "rank": 20,
+          "keyword": "🎁노트북 미니어처 언박싱 #sanrio #kawaii #miniature",
+          "norm_key": "🎁노트북미니어처언박싱#sanrio#kawaii#miniature",
+          "category": null,
           "growth_label": null,
           "interest_index": null,
-          "view_label": null,
-          "detail": "아이디어 제품 언박싱 무선 가습기·온습도계 포함 · 유료 광고 포함 · Last Updated 7 days ago",
-          "source_url": "https://www.youtube.com/watch?v=pswMtBx8NpM"
+          "view_label": "조회수 552,496회",
+          "detail": "베리문 Berry Moon · 2026-12-25T11:36:07Z",
+          "source_url": "https://www.youtube.com/watch?v=QXB5vVXXJ-g"
+        },
+        {
+          "id": null,
+          "source": "youtube",
+          "date": "2026-12-31",
+          "kind": "shopping",
+          "rank": 21,
+          "keyword": "찾아라!황금클로버!? 산리오피규어 랜덤깡 unboxing SANRIO blindbox #산리오 #언박싱 #랜덤깡 #헬로키티 #sanrio #hellokitty #shorts",
+          "norm_key": "찾아라!황금클로버!?산리오피규어랜덤깡unboxingsanrioblindbox#산리오#언박싱#랜덤깡#헬로키티#sanrio#hellokitty#shorts",
+          "category": null,
+          "growth_label": null,
+          "interest_index": null,
+          "view_label": "조회수 583,434회",
+          "detail": "다꾸녀신 · 2026-12-24T11:04:53Z",
+          "source_url": "https://www.youtube.com/watch?v=_Ye_c4XxTB8"
+        },
+        {
+          "id": null,
+          "source": "youtube",
+          "date": "2026-12-31",
+          "kind": "rising",
+          "rank": 22,
+          "keyword": "크리스마스에 솔로인 사람 추천",
+          "norm_key": "크리스마스에솔로인사람추천",
+          "category": null,
+          "growth_label": null,
+          "interest_index": null,
+          "view_label": "조회수 256,220회",
+          "detail": "걍매실 · 2026-12-25T09:36:34Z",
+          "source_url": "https://www.youtube.com/watch?v=q8iHvOe-YZc"
+        },
+        {
+          "id": null,
+          "source": "youtube",
+          "date": "2026-12-31",
+          "kind": "shopping",
+          "rank": 23,
+          "keyword": "💖토이 diy 어드벤트캘린더 언박싱 Unboxing toy Adventcalander diy Gift #chiikawa #ちいかわ #toystory",
+          "norm_key": "💖토이diy어드벤트캘린더언박싱unboxingtoyadventcalanderdiygift#chiikawa#ちいかわ#toystory",
+          "category": null,
+          "growth_label": null,
+          "interest_index": null,
+          "view_label": "조회수 280,547회",
+          "detail": "슈가밍 Sugar Ming · 2026-12-30T10:04:18Z",
+          "source_url": "https://www.youtube.com/watch?v=H7AtWfYowok"
+        },
+        {
+          "id": null,
+          "source": "youtube",
+          "date": "2026-12-31",
+          "kind": "rising",
+          "rank": 24,
+          "keyword": "씻기만 해도 돈이 생기는 비누 발견 🤑🧼",
+          "norm_key": "씻기만해도돈이생기는비누발견🤑🧼",
+          "category": null,
+          "growth_label": null,
+          "interest_index": null,
+          "view_label": "조회수 268,214회",
+          "detail": "리뷰하는 회사원 · 2026-12-28T09:30:03Z",
+          "source_url": "https://www.youtube.com/watch?v=dkUDhPnvGzw"
+        },
+        {
+          "id": null,
+          "source": "youtube",
+          "date": "2026-12-31",
+          "kind": "rising",
+          "rank": 25,
+          "keyword": "Unboxing A Rare Squishy Package!",
+          "norm_key": "unboxingararesquishypackage!",
+          "category": null,
+          "growth_label": null,
+          "interest_index": null,
+          "view_label": "조회수 179,011회",
+          "detail": "Nichole Jacklyne · 2026-12-28T01:31:19Z",
+          "source_url": "https://www.youtube.com/watch?v=AKsSwzQMFJI"
+        },
+        {
+          "id": null,
+          "source": "youtube",
+          "date": "2026-12-31",
+          "kind": "shopping",
+          "rank": 26,
+          "keyword": "스트리머 110명이 왔던 생일파티 선물 언박싱",
+          "norm_key": "스트리머110명이왔던생일파티선물언박싱",
+          "category": null,
+          "growth_label": null,
+          "interest_index": null,
+          "view_label": "조회수 273,999회",
+          "detail": "장지수 · 2026-12-26T09:15:35Z",
+          "source_url": "https://www.youtube.com/watch?v=r7Y02WzyZTk"
+        },
+        {
+          "id": null,
+          "source": "youtube",
+          "date": "2026-12-31",
+          "kind": "rising",
+          "rank": 27,
+          "keyword": "여친 앞에서 카드깡 금지 #포켓몬 #포켓몬카드",
+          "norm_key": "여친앞에서카드깡금지#포켓몬#포켓몬카드",
+          "category": null,
+          "growth_label": null,
+          "interest_index": null,
+          "view_label": "조회수 230,133회",
+          "detail": "보라도리몬 · 2026-12-26T08:08:20Z",
+          "source_url": "https://www.youtube.com/watch?v=ib61H8YLH_I"
+        },
+        {
+          "id": null,
+          "source": "youtube",
+          "date": "2026-12-31",
+          "kind": "rising",
+          "rank": 28,
+          "keyword": "The Ultimate Relaxing Paw Patrol Toy Unboxing for U.S. Collectors🇺🇸 #pawpatroltoys #targetfinds",
+          "norm_key": "theultimaterelaxingpawpatroltoyunboxingforu.s.collectors🇺🇸#pawpatroltoys#targetfinds",
+          "category": null,
+          "growth_label": null,
+          "interest_index": null,
+          "view_label": "조회수 219,765회",
+          "detail": "honey toys ASMR · 2026-12-28T01:00:02Z",
+          "source_url": "https://www.youtube.com/watch?v=tEBouU8ez1E"
+        },
+        {
+          "id": null,
+          "source": "youtube",
+          "date": "2026-12-31",
+          "kind": "shopping",
+          "rank": 29,
+          "keyword": "이 난장판에 언박싱! 딴 세상 사는 문재인🤦",
+          "norm_key": "이난장판에언박싱!딴세상사는문재인🤦",
+          "category": null,
+          "growth_label": null,
+          "interest_index": null,
+          "view_label": "조회수 163,010회",
+          "detail": "세상경사 · 2026-12-28T00:52:41Z",
+          "source_url": "https://www.youtube.com/watch?v=wsJ0Db5pYok"
+        },
+        {
+          "id": null,
+          "source": "youtube",
+          "date": "2026-12-31",
+          "kind": "rising",
+          "rank": 30,
+          "keyword": "Blokees | Cyclops Unboxing ASMR #cyclops #avengersdoomsday #asmr #unboxing #blokees",
+          "norm_key": "blokees|cyclopsunboxingasmr#cyclops#avengersdoomsday#asmr#unboxing#blokees",
+          "category": null,
+          "growth_label": null,
+          "interest_index": null,
+          "view_label": "조회수 164,173회",
+          "detail": "Atsugang The Toy Collector · 2026-12-24T23:30:23Z",
+          "source_url": "https://www.youtube.com/watch?v=2UjF3yxShxY"
         }
-      ]
+      ],
+      "status": "success",
+      "note": "유튜브 Data API v3 최근 7일 상품 관련 영상 신호. 조회수는 영상 기준 수치이며 공식 분야 순위가 아닙니다."
     }
   ],
   "seasonal_history": [
